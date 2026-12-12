@@ -5,7 +5,6 @@
 Neural Network Lab Project, Department of CSE, International Islamic University Chittagong (IIUC)
 
 | Member | Student ID |
-|---|---|
 | Masudur Rahman | C231130 |
 | A A R Farabi | C231127 |
 
