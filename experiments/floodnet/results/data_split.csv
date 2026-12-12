@@ -1,0 +1,4 @@
+Split,Total,Flooded,Non-Flooded
+Train,278,36,242
+Validation,60,8,52
+Test,60,7,53
